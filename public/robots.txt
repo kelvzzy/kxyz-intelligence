@@ -1,0 +1,29 @@
+User-agent: *
+Allow: /
+
+# Sitemap location
+Sitemap: https://kiyke.click/sitemap.xml
+
+# Disallow admin areas
+Disallow: /admin/
+Disallow: /api/
+Disallow: /config/
+Disallow: /classes/
+Disallow: /data/
+Disallow: /logs/
+Disallow: /vendor/
+Disallow: /install.php
+
+# Allow important pages
+Allow: /index.html
+Allow: /app.html
+Allow: /cv-portal.html
+Allow: /articles.html
+Allow: /articles/
+Allow: /privacy-policy.html
+Allow: /terms-of-service.html
+Allow: /sitemap.html
+Allow: /ads.txt
+
+# Crawl delay (optional)
+Crawl-delay: 1

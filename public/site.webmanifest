@@ -1,0 +1,23 @@
+{
+  "name": "KxyZ-Intelligence",
+  "short_name": "KxyZ",
+  "description": "Strategist. Architect. Builder. Cloud · Cybersecurity · Real Estate · Fashion · Contracting.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#050d1f",
+  "theme_color": "#050d1f",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/apple-icon.svg",
+      "sizes": "180x180",
+      "type": "image/svg+xml",
+      "purpose": "apple touch icon"
+    }
+  ]
+}

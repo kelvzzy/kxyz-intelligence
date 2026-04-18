@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="630" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#050d1f"/>
+      <stop offset="60%" stop-color="#071428"/>
+      <stop offset="100%" stop-color="#0a1a32"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="600" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#f0b429"/>
+      <stop offset="100%" stop-color="#06b6d4"/>
+    </linearGradient>
+    <linearGradient id="glow" x1="0" y1="0" x2="0" y2="630" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#2563eb" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#050d1f" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="630" fill="url(#bg)"/>
+
+  <!-- Blue glow top-left -->
+  <ellipse cx="200" cy="150" rx="400" ry="280" fill="#2563eb" opacity="0.08"/>
+
+  <!-- Gold glow bottom-right -->
+  <ellipse cx="1050" cy="500" rx="300" ry="200" fill="#f0b429" opacity="0.06"/>
+
+  <!-- Grid lines horizontal -->
+  <g stroke="#2563eb" stroke-opacity="0.06" stroke-width="1">
+    <line x1="0" y1="105" x2="1200" y2="105"/>
+    <line x1="0" y1="210" x2="1200" y2="210"/>
+    <line x1="0" y1="315" x2="1200" y2="315"/>
+    <line x1="0" y1="420" x2="1200" y2="420"/>
+    <line x1="0" y1="525" x2="1200" y2="525"/>
+    <!-- vertical -->
+    <line x1="200" y1="0" x2="200" y2="630"/>
+    <line x1="400" y1="0" x2="400" y2="630"/>
+    <line x1="600" y1="0" x2="600" y2="630"/>
+    <line x1="800" y1="0" x2="800" y2="630"/>
+    <line x1="1000" y1="0" x2="1000" y2="630"/>
+  </g>
+
+  <!-- Left accent bar -->
+  <rect x="80" y="180" width="4" height="270" fill="url(#gold)" rx="2"/>
+
+  <!-- Brand name -->
+  <text x="110" y="290" font-family="Arial Black, Arial, sans-serif" font-weight="900" font-size="72" fill="#f0f6ff" letter-spacing="-2">KxyZ-Intelligence</text>
+
+  <!-- Tagline -->
+  <text x="112" y="350" font-family="Arial, sans-serif" font-weight="400" font-size="26" fill="#8ba3c7" letter-spacing="1">Strategist · Architect · Builder</text>
+
+  <!-- Domain pills -->
+  <g font-family="Arial, sans-serif" font-size="16" font-weight="600" letter-spacing="1">
+    <!-- Cloud -->
+    <rect x="112" y="390" width="130" height="34" rx="4" fill="#2563eb" fill-opacity="0.15" stroke="#2563eb" stroke-opacity="0.3" stroke-width="1"/>
+    <text x="177" y="412" fill="#60a5fa" text-anchor="middle">☁ Cloud</text>
+    <!-- Security -->
+    <rect x="254" y="390" width="150" height="34" rx="4" fill="#06b6d4" fill-opacity="0.12" stroke="#06b6d4" stroke-opacity="0.3" stroke-width="1"/>
+    <text x="329" y="412" fill="#06b6d4" text-anchor="middle">🔒 Security</text>
+    <!-- Real Estate -->
+    <rect x="416" y="390" width="170" height="34" rx="4" fill="#f0b429" fill-opacity="0.1" stroke="#f0b429" stroke-opacity="0.3" stroke-width="1"/>
+    <text x="501" y="412" fill="#f0b429" text-anchor="middle">🏢 Real Estate</text>
+    <!-- Fashion -->
+    <rect x="598" y="390" width="140" height="34" rx="4" fill="#a78bfa" fill-opacity="0.12" stroke="#a78bfa" stroke-opacity="0.3" stroke-width="1"/>
+    <text x="668" y="412" fill="#a78bfa" text-anchor="middle">✨ Fashion</text>
+  </g>
+
+  <!-- URL -->
+  <text x="112" y="490" font-family="Arial, sans-serif" font-size="20" fill="#3d5a80" letter-spacing="2">kiyke.click</text>
+
+  <!-- Live dot -->
+  <circle cx="112" cy="530" r="6" fill="#22c55e"/>
+  <text x="128" y="535" font-family="Arial, sans-serif" font-size="16" fill="#3d5a80" letter-spacing="1">Available for Strategic Engagements</text>
+
+  <!-- Right large K watermark -->
+  <text x="820" y="520" font-family="Arial Black, Arial, sans-serif" font-weight="900" font-size="420" fill="#2563eb" fill-opacity="0.04" letter-spacing="-10">K</text>
+</svg>
